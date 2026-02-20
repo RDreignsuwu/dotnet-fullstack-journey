@@ -1,0 +1,2 @@
+# dotnet-fullstack-journey
+This repo shows the steps which I covered whilelearning to be an awesome .Net Full Stack Developer.
